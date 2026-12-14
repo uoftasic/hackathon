@@ -1,0 +1,17 @@
+---
+title: "ASIC track"
+subtitle: "Documentation for teams designing a chip at the IC Hackathon."
+---
+
+These pages cover everything an ASIC-track team needs during the week: setting up the tools, the design flow from RTL or schematic to layout, and what to hand in at the end.
+
+| Page | What it covers |
+|---|---|
+| [Setup](setup.qmd) | Installing the open-source tools and checking they work |
+| [Design flow](design-flow.qmd) | Going from a design to a layout that passes DRC and LVS |
+| [Submission](submission.qmd) | What to submit, when, and how it's judged |
+
+::: {.callout-tip}
+## New to chip design?
+The team's self-paced courses on [edu.uoftasic.com](https://edu.uoftasic.com) are a good way to prepare before the week. IC101 covers the tool setup used here.
+:::

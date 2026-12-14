@@ -1,0 +1,9 @@
+---
+title: "Getting started"
+subtitle: "Installing the tools and running an example game."
+---
+
+::: {.callout-note}
+## Coming soon
+This page will be filled in before the hackathon.
+:::

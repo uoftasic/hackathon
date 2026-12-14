@@ -1,0 +1,9 @@
+---
+title: "Setup"
+subtitle: "Installing the open-source tools and checking they work."
+---
+
+::: {.callout-note}
+## Coming soon
+This page will be filled in before the hackathon.
+:::

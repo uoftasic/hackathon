@@ -1,0 +1,9 @@
+---
+title: "Hardware"
+subtitle: "How the console works inside, and running it on the FPGA."
+---
+
+::: {.callout-note}
+## Coming soon
+This page will be filled in before the hackathon.
+:::

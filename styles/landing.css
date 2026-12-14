@@ -1,0 +1,582 @@
+/* ==========================================================================
+   IC Hackathon landing page (index.qmd, page-layout: custom).
+   Uses the --asic-* variables from hackathon.scss.
+   ========================================================================== */
+
+.hk {
+  --hk-signal: #F1C500;
+  --hk-signal-soft: rgba(241, 197, 0, 0.12);
+  --hk-grid: rgba(124, 196, 232, 0.07);
+  --hk-wrap: 1120px;
+  color: var(--asic-ink);
+}
+
+/* Quarto's custom layout still wraps us in main.content; let sections run edge to edge. */
+body:has(.hk) main.content {
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+
+body:has(.hk) #quarto-content {
+  padding: 0;
+}
+
+.hk-wrap {
+  max-width: var(--hk-wrap);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.hk-narrow {
+  max-width: 780px;
+}
+
+/* ---------- Hero ---------- */
+
+.hk-hero {
+  position: relative;
+  padding: 5.5rem 0 5rem;
+  border-bottom: 1px solid var(--asic-rule);
+  background:
+    radial-gradient(ellipse 60% 70% at 78% 40%, rgba(56, 163, 199, 0.16), transparent 70%),
+    linear-gradient(var(--hk-grid) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, var(--hk-grid) 1px, transparent 1px) 0 0 / 32px 32px,
+    var(--asic-bg);
+  overflow: hidden;
+}
+
+.hk-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .hk-hero-grid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  }
+}
+
+.hk-eyebrow,
+.hk-kicker,
+.hk-card-tag,
+.hk-step-n,
+.hk-glance-k,
+.hk-facts dt {
+  font-family: var(--asic-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8125rem;
+}
+
+.hk-eyebrow {
+  color: var(--hk-signal);
+  margin-bottom: 1rem;
+}
+
+.hk .hk-title {
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.25rem;
+  color: #FFFFFF;
+  border: none;
+}
+
+.hk-year {
+  color: var(--hk-signal);
+}
+
+.hk-lede {
+  font-size: 1.15rem;
+  color: var(--asic-ink-muted);
+  max-width: 56ch;
+  margin-bottom: 2rem;
+}
+
+.hk-facts {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 2.25rem;
+}
+
+.hk-facts > div {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.hk-facts dt {
+  color: var(--asic-ink-muted);
+  font-weight: 500;
+}
+
+.hk-facts dd {
+  margin: 0;
+  color: var(--asic-ink);
+}
+
+.hk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hk .hk-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.75rem 1.35rem;
+  border: 1px solid var(--asic-rule);
+  border-radius: 3px;
+  color: var(--asic-ink);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  background: rgba(20, 31, 53, 0.6);
+  transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+.hk .hk-btn:hover {
+  border-color: var(--asic-blue);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.hk .hk-btn-primary {
+  background: var(--hk-signal);
+  border-color: var(--hk-signal);
+  color: #14171F;
+}
+
+.hk .hk-btn-primary:hover {
+  background: #FFD426;
+  border-color: #FFD426;
+  color: #14171F;
+}
+
+.hk .hk-btn[aria-disabled="true"] {
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Hero background: SimProc die render under a navy scrim */
+.hk-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(13, 21, 38, 0.97) 0%, rgba(13, 21, 38, 0.88) 45%, rgba(13, 21, 38, 0.55) 100%),
+    url("../assets/img/simproc-die.png") center / cover no-repeat;
+  z-index: 0;
+}
+
+.hk-hero > .hk-wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.hk-hero-photo {
+  display: none;
+  margin: 0;
+}
+
+@media (min-width: 960px) {
+  .hk-hero-photo {
+    display: block;
+    transform: rotate(1.5deg);
+  }
+}
+
+.hk-hero-photo img,
+.hk-figure img {
+  width: 100%;
+  display: block;
+  border: 1px solid rgba(241, 197, 0, 0.55);
+  border-radius: 3px;
+  box-shadow: 0 0 0 8px rgba(241, 197, 0, 0.06), 0 30px 80px rgba(0, 0, 0, 0.5);
+}
+
+.hk-hero-photo figcaption,
+.hk-figure figcaption {
+  font-family: var(--asic-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--asic-ink-muted);
+  margin-top: 0.9rem;
+}
+
+.hk-figure {
+  margin: 0;
+}
+
+/* ---------- Stats row ---------- */
+
+.hk-stats {
+  background: #0A1120;
+  border-bottom: 1px solid var(--asic-rule);
+  padding: 2.25rem 0;
+}
+
+.hk-stats-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (min-width: 820px) {
+  .hk-stats-row {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.hk .hk-stat {
+  font-family: var(--asic-mono);
+  font-size: clamp(2.2rem, 4.5vw, 3.2rem);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--hk-signal);
+  letter-spacing: -0.03em;
+  margin: 0 0 0.4rem;
+}
+
+.hk-stat sup {
+  font-size: 0.45em;
+  vertical-align: super;
+}
+
+.hk .hk-stat-k {
+  color: var(--asic-ink-muted);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* ---------- Images in sections ---------- */
+
+.hk-two-media {
+  align-items: center !important;
+}
+
+.hk-card.hk-card-img {
+  padding: 0;
+  overflow: hidden;
+}
+
+.hk-card-img > img {
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid var(--asic-rule);
+}
+
+.hk-card-img > div {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.hk-gallery-wide {
+  display: block;
+  margin: 2rem 0;
+  border: 1px solid var(--asic-rule);
+  border-radius: 3px;
+  overflow: hidden;
+  transition: border-color 160ms ease;
+}
+
+.hk-gallery-wide:hover {
+  border-color: var(--hk-signal);
+}
+
+.hk-gallery-wide img {
+  width: 100%;
+  display: block;
+}
+
+.hk-partner {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.hk-partner-k {
+  font-family: var(--asic-mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--asic-ink-muted);
+}
+
+/* The Cognichip logo is dark ink, so it sits on a light plate */
+.hk-partner-logo {
+  background: #F4F6F9;
+  border-radius: 3px;
+  padding: 0.7rem 1.1rem;
+  display: inline-flex;
+}
+
+.hk-partner-logo img {
+  height: 26px;
+  width: auto;
+  display: block;
+}
+
+/* ---------- Sections ---------- */
+
+.hk-section {
+  padding: 5rem 0;
+  border-bottom: 1px solid var(--asic-rule);
+  scroll-margin-top: 4rem;
+}
+
+.hk-section-alt {
+  background: #0A1120;
+}
+
+.hk-kicker {
+  color: var(--hk-signal);
+  margin-bottom: 0.5rem;
+}
+
+.hk h2 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 700;
+  margin: 0 0 1.5rem;
+  border: none;
+  padding: 0;
+  color: #FFFFFF;
+}
+
+.hk h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  color: #FFFFFF;
+}
+
+.hk p {
+  max-width: 68ch;
+}
+
+.hk a:not(.hk-btn):not(.hk-card-link) {
+  color: var(--asic-blue);
+}
+
+.hk-two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+}
+
+@media (min-width: 900px) {
+  .hk-two {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 4rem;
+    align-items: start;
+  }
+}
+
+.hk-glance {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--asic-rule);
+}
+
+.hk-glance li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--asic-rule);
+}
+
+.hk-glance-k {
+  color: var(--asic-ink-muted);
+}
+
+.tba {
+  display: inline-block;
+  font-family: var(--asic-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--hk-signal);
+  background: var(--hk-signal-soft);
+  border: 1px dashed rgba(241, 197, 0, 0.5);
+  border-radius: 3px;
+  padding: 0.05rem 0.45rem;
+  margin-left: 0.35rem;
+  vertical-align: 0.1em;
+}
+
+.hk-note {
+  color: var(--asic-ink-muted);
+  border-left: 2px solid var(--hk-signal);
+  padding-left: 1rem;
+}
+
+/* ---------- Track cards ---------- */
+
+.hk-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 820px) {
+  .hk-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.hk-card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  border: 1px solid var(--asic-rule);
+  border-top: 3px solid var(--hk-signal);
+  background: var(--asic-surface);
+  border-radius: 3px;
+}
+
+.hk-card p {
+  color: var(--asic-ink-muted);
+}
+
+.hk-card-tag {
+  color: var(--hk-signal) !important;
+  margin-bottom: 0.4rem;
+}
+
+.hk .hk-card-link {
+  margin-top: auto;
+  font-weight: 600;
+  color: var(--hk-signal);
+  text-decoration: none;
+}
+
+.hk .hk-card-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Steps ---------- */
+
+.hk-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 820px) {
+  .hk-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.hk-steps li {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--asic-rule);
+}
+
+.hk-step-n {
+  display: block;
+  color: var(--hk-signal);
+  margin-bottom: 0.6rem;
+}
+
+.hk-steps p {
+  color: var(--asic-ink-muted);
+}
+
+/* ---------- FAQ ---------- */
+
+.hk-faq details {
+  border-bottom: 1px solid var(--asic-rule);
+}
+
+.hk-faq details:first-child {
+  border-top: 1px solid var(--asic-rule);
+}
+
+.hk-faq summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 1.1rem 2rem 1.1rem 0;
+  font-weight: 600;
+  position: relative;
+  color: #FFFFFF;
+}
+
+.hk-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.hk-faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 0.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: var(--asic-mono);
+  font-size: 1.25rem;
+  color: var(--hk-signal);
+}
+
+.hk-faq details[open] summary::after {
+  content: "−";
+}
+
+.hk-faq details p {
+  color: var(--asic-ink-muted);
+  padding-bottom: 1.1rem;
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hk .hk-btn {
+    transition: none;
+  }
+}
+
+/* Trillium spec grid inside its track card */
+.hk-spec {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  margin: 0.5rem 0 1.75rem;
+  background: var(--asic-rule);
+  border: 1px solid var(--asic-rule);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.hk-spec > div {
+  background: #0A1120;
+  padding: 0.9rem 1rem;
+}
+
+.hk-spec dt {
+  font-family: var(--asic-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--asic-ink-muted);
+  font-weight: 500;
+}
+
+.hk-spec dd {
+  margin: 0.2rem 0 0;
+  font-family: var(--asic-mono);
+  font-size: 1.15rem;
+  color: var(--hk-signal);
+}

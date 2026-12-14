@@ -1,0 +1,23 @@
+---
+title: "Trillium"
+subtitle: "Documentation for the first-year track: write a game for the Trillium console."
+---
+
+Trillium is a small game console made by the UofT ASIC Team for the IC Hackathon. The console is hardware written in SystemVerilog: a RISC-V CPU, a video unit that draws tiles and sprites, and a sound chip. You write a game for it in C, and run it either in a simulator on your laptop or on a DE1-SoC FPGA board with a VGA monitor.
+
+The goal for the week is to fit as much fun as you can into very little:
+
+| | |
+|---|---|
+| Screen | 160 x 120 pixels, 8 palettes of 4 colours |
+| Graphics | 256 tiles of 8 x 8 pixels, a scrolling 32 x 32 tile background, 64 sprites (at most 8 on one line) |
+| Sound | 2 square-wave channels and 1 noise channel |
+| Buttons | Up, Down, Left, Right, A, B, Start, Select |
+| Game size | 32 KB of ROM for code, art and music; 8 KB of RAM |
+| CPU | RISC-V (RV32I with multiply), 4.17 MHz: 70,000 cycles per frame at 59.5 frames per second |
+
+| Page | What it covers |
+|---|---|
+| [Getting started](getting-started.qmd) | Installing the tools and running an example game |
+| [SDK reference](sdk.qmd) | The C library for graphics, sound and input |
+| [Hardware](hardware.qmd) | How the console works inside, and running it on the FPGA |

@@ -1,0 +1,227 @@
+---
+pagetitle: "UofT ASIC IC Hackathon 2027"
+page-layout: custom
+toc: false
+search: false
+---
+
+<!--
+  Placeholders are marked with class="tba" or a TODO comment.
+  Fill them in as details are confirmed: venue, sign-up form, Luma event,
+  day-by-day schedule, prize list, sponsors.
+  Dates, campus, tapeout prizes and the 2026 numbers come from the
+  Dec 3, 2026 general meeting deck.
+-->
+
+```{=html}
+<div class="hk">
+
+<section class="hk-hero">
+  <div class="hk-hero-bg" aria-hidden="true"></div>
+  <div class="hk-wrap hk-hero-grid">
+    <div class="hk-hero-copy">
+      <p class="hk-eyebrow">UofT ASIC Team · Reading Week 2027</p>
+      <h1 class="hk-title">IC Hackathon <span class="hk-year">2027</span></h1>
+      <p class="hk-lede">Seven days to design real hardware. Start with workshops, build with mentors beside you, and show your work to judges at the end of the week. Prizes include tapeouts. No chip design experience needed.</p>
+
+      <dl class="hk-facts">
+        <div><dt>When</dt><dd>February 15–19, 2027, over Reading Week</dd></div>
+        <div><dt>Where</dt><dd>St. George campus, University of Toronto <span class="tba">room TBA</span></dd></div>
+        <div><dt>Who</dt><dd>Undergraduate students, beginners welcome</dd></div>
+      </dl>
+
+      <div class="hk-actions">
+        <!-- TODO: replace href with the sign-up form and drop aria-disabled -->
+        <a class="hk-btn hk-btn-primary" href="#" aria-disabled="true">Sign-ups open soon</a>
+        <!-- TODO: replace with the Luma event page once it exists -->
+        <a class="hk-btn" href="https://lu.ma/uoft-asic">Luma calendar</a>
+        <a class="hk-btn" href="https://discord.gg/hrJnP5UsGz">Join the Discord</a>
+      </div>
+    </div>
+
+    <figure class="hk-hero-photo">
+      <img src="assets/img/2026-fpgaudio.jpg" alt="The FPGAudio team presenting at the 2026 IC Hackathon">
+      <figcaption>FPGAudio presenting at the 2026 IC Hackathon</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="hk-stats" aria-label="The 2026 IC Hackathon in numbers">
+  <div class="hk-wrap hk-stats-row">
+    <div><p class="hk-stat">200+</p><p class="hk-stat-k">applicants in 2026</p></div>
+    <div><p class="hk-stat">26</p><p class="hk-stat-k">teams competed</p></div>
+    <div><p class="hk-stat">7</p><p class="hk-stat-k">days of building</p></div>
+    <div><p class="hk-stat">2<sup>nd</sup></p><p class="hk-stat-k">year running</p></div>
+  </div>
+</section>
+
+<section id="about" class="hk-section">
+  <div class="hk-wrap hk-two">
+    <div>
+      <p class="hk-kicker">About</p>
+      <h2>A week to go from zero to hardware</h2>
+      <p>The IC Hackathon is the UofT ASIC Team's yearly design sprint, held over Reading Week. It's built for students who haven't designed hardware before as much as for those who have. Every team gets set up with open-source tools on day one, works with mentors through the week, and presents to judges at the end.</p>
+      <p>In 2026 we ran what we believe was Canada's first IC hackathon. Over 200 students applied and 26 teams went from workshops to real designs in seven days.</p>
+    </div>
+    <ul class="hk-glance">
+      <li><span class="hk-glance-k">Dates</span><span>Feb 15–19, 2027</span></li>
+      <li><span class="hk-glance-k">Campus</span><span>St. George</span></li>
+      <li><span class="hk-glance-k">Tracks</span><span>Trillium and ASIC</span></li>
+      <li><span class="hk-glance-k">Tools</span><span>Open source, free to install</span></li>
+      <li><span class="hk-glance-k">Prizes</span><span>Include tapeouts</span></li>
+      <li><span class="hk-glance-k">Team size</span><span class="tba">TBA</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="tracks" class="hk-section hk-section-alt">
+  <div class="hk-wrap">
+    <p class="hk-kicker">Tracks</p>
+    <h2>Pick a track</h2>
+    <div class="hk-cards">
+      <article class="hk-card">
+        <p class="hk-card-tag">First-year track</p>
+        <h3>Trillium</h3>
+        <p>Trillium is a small game console made by the team. Its CPU, graphics and sound are written in SystemVerilog, and you write games for it in C. You get one week to fit as much fun as you can into 32 KB of ROM, then play it in a simulator or on an FPGA board.</p>
+        <dl class="hk-spec">
+          <div><dt>Screen</dt><dd>160 × 120</dd></div>
+          <div><dt>ROM</dt><dd>32 KB</dd></div>
+          <div><dt>RAM</dt><dd>8 KB</dd></div>
+          <div><dt>Sprites</dt><dd>64</dd></div>
+          <div><dt>CPU</dt><dd>RV32I</dd></div>
+          <div><dt>Sound</dt><dd>3 channels</dd></div>
+        </dl>
+        <a class="hk-card-link" href="trillium-docs/index.html">Trillium docs →</a>
+      </article>
+      <article class="hk-card hk-card-img">
+        <img src="assets/img/layout-seminar.jpg" alt="Students at a UofT ASIC seminar on chip layout">
+        <div>
+          <p class="hk-card-tag">ASIC track</p>
+          <h3>Design a chip</h3>
+          <p>Design, simulate and lay out your own integrated circuit with open-source EDA tools, with mentors from the team and from industry.</p>
+          <a class="hk-card-link" href="asic-docs/index.html">ASIC docs →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="schedule" class="hk-section">
+  <div class="hk-wrap">
+    <p class="hk-kicker">Schedule</p>
+    <h2>How the week runs</h2>
+    <ol class="hk-steps">
+      <li>
+        <span class="hk-step-n">01</span>
+        <h3>Kickoff and workshops</h3>
+        <p>Get your tools installed and sit in on crash courses for your track.</p>
+      </li>
+      <li>
+        <span class="hk-step-n">02</span>
+        <h3>Design sprint</h3>
+        <p>Build, test and iterate on your project, with mentors on hand through the week.</p>
+      </li>
+      <li>
+        <span class="hk-step-n">03</span>
+        <h3>Demos and judging</h3>
+        <p>Show your work to a panel of judges from the university and industry.</p>
+      </li>
+    </ol>
+    <!-- TODO: day-by-day schedule -->
+    <p class="hk-note">The day-by-day schedule will be posted here closer to the event. Monday, February 15 is Family Day.</p>
+  </div>
+</section>
+
+<section id="prizes" class="hk-section hk-section-alt">
+  <div class="hk-wrap hk-two hk-two-media">
+    <div>
+      <p class="hk-kicker">Prizes</p>
+      <h2>Prizes include tapeouts</h2>
+      <p>The best designs can be sent off to be made into real chips. The rest of the prize list and the judging criteria will be announced before the event.</p>
+      <!-- TODO: prize categories and judging criteria -->
+      <p class="hk-note">Full prize list and judging criteria <span class="tba">TBA</span></p>
+    </div>
+    <figure class="hk-figure">
+      <img src="assets/img/simproc-board.jpg" alt="The team's SimProc chip on its Tiny Tapeout demo board, still in the anti-static bag">
+      <figcaption>SimProc, the team's first chip, back from the fab</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="past" class="hk-section">
+  <div class="hk-wrap">
+    <p class="hk-kicker">2026</p>
+    <h2>What teams built last year</h2>
+    <p>Implant chips, RTL accelerators, trading hardware, audio processors and a hardware ray tracer. Every project is in the <a href="https://uoft-ic-hackathon.devpost.com/project-gallery">2026 Devpost gallery</a>.</p>
+    <a class="hk-gallery-wide" href="https://uoft-ic-hackathon.devpost.com/project-gallery">
+      <img src="assets/img/2026-projects.jpg" alt="Grid of 2026 IC Hackathon project submissions on Devpost, several marked as winners">
+    </a>
+    <div class="hk-partner">
+      <span class="hk-partner-k">2026 run with</span>
+      <span class="hk-partner-logo"><img src="assets/img/cognichip.png" alt="Cognichip"></span>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="hk-section hk-section-alt">
+  <div class="hk-wrap hk-narrow">
+    <p class="hk-kicker">FAQ</p>
+    <h2>Questions</h2>
+    <div class="hk-faq">
+      <details>
+        <summary>Do I need chip design experience?</summary>
+        <p>No. The week opens with workshops that set up the tools and cover what you need for your track. Mentors are around all week.</p>
+      </details>
+      <details>
+        <summary>What should I bring?</summary>
+        <p>A laptop. All of the tools are open source and free; the docs for each track walk you through installing them.</p>
+      </details>
+      <details>
+        <summary>Which track should I pick?</summary>
+        <p>If you're in first year or have never written hardware, start with Trillium. If you've taken a digital or analog design course, or done the team's courses on <a href="https://edu.uoftasic.com">edu.uoftasic.com</a>, the ASIC track is for you.</p>
+      </details>
+      <details>
+        <summary>When and where is it?</summary>
+        <p>February 15 to 19, 2027, over Reading Week, on the St. George campus. The room will be posted here and on Luma.</p>
+      </details>
+      <details>
+        <summary>Who can take part?</summary>
+        <!-- TODO -->
+        <p><span class="tba">TBA</span></p>
+      </details>
+      <details>
+        <summary>How big can teams be?</summary>
+        <!-- TODO -->
+        <p><span class="tba">TBA</span></p>
+      </details>
+      <details>
+        <summary>Does it cost anything?</summary>
+        <!-- TODO -->
+        <p><span class="tba">TBA</span></p>
+      </details>
+      <details>
+        <summary>I have another question.</summary>
+        <p>Ask in the <a href="https://discord.gg/hrJnP5UsGz">UofT ASIC Discord</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="sponsors" class="hk-section">
+  <div class="hk-wrap hk-two hk-two-media">
+    <div>
+      <p class="hk-kicker">Sponsors</p>
+      <h2>Sponsors</h2>
+      <!-- TODO: sponsor logos -->
+      <p class="hk-note">Sponsors for 2027 will be listed here.</p>
+      <p>Companies can run a workshop, send mentors and judges, or fund a prize. The sponsorship tiers are on <a href="https://docs.uoftasic.com/partnerships/">docs.uoftasic.com</a>.</p>
+    </div>
+    <figure class="hk-figure">
+      <img src="assets/img/fall-kickoff.jpg" alt="A full room of students at the UofT ASIC fall kickoff, September 2026">
+      <figcaption>The UofT ASIC fall kickoff, September 2026</figcaption>
+    </figure>
+  </div>
+</section>
+
+</div>
+```

@@ -1,0 +1,9 @@
+---
+title: "SDK reference"
+subtitle: "The C library for graphics, sound and input."
+---
+
+::: {.callout-note}
+## Coming soon
+This page will be filled in before the hackathon.
+:::

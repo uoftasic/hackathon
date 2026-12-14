@@ -1,0 +1,9 @@
+---
+title: "Submission"
+subtitle: "What to submit, when, and how it's judged."
+---
+
+::: {.callout-note}
+## Coming soon
+This page will be filled in before the hackathon.
+:::
