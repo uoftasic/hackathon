@@ -20,7 +20,6 @@ search: false
   <div class="hk-hero-bg" aria-hidden="true"></div>
   <div class="hk-wrap hk-hero-grid">
     <div class="hk-hero-copy">
-      <p class="hk-eyebrow">The UofT ASIC IC Hackathon · Reading Week 2027</p>
       <h1 class="hk-title">IC Hacks <span class="hk-year">2027</span></h1>
       <p class="hk-lede">Seven days to design real hardware. This year's challenge is chips for video games. Start with workshops, build with mentors beside you, and show your work to judges at the end of the week. Prizes include tapeouts. No chip design experience needed.</p>
 
@@ -57,7 +56,6 @@ search: false
 <section id="about" class="hk-section">
   <div class="hk-wrap hk-two">
     <div>
-      <p class="hk-kicker">About</p>
       <h2>A week to go from zero to hardware</h2>
       <p>The IC Hackathon is the UofT ASIC Team's yearly design sprint, held over Reading Week. It's built for students who haven't designed hardware before as much as for those who have. Every team gets set up with open-source tools on day one, works with mentors through the week, and presents to judges at the end.</p>
       <p>In 2026 we ran what we believe was Canada's first IC hackathon. Over 200 students applied and 26 teams went from workshops to real designs in seven days.</p>
@@ -76,7 +74,6 @@ search: false
 <section id="challenge" class="hk-section hk-section-alt">
   <div class="hk-wrap hk-two">
     <div>
-      <p class="hk-kicker">The challenge</p>
       <h2>Chips for video games</h2>
       <p>Games have pushed hardware forward for decades: custom chips for graphics, audio, memory, storage and motion control, and now AI acceleration. This year, every team builds hardware for games.</p>
     </div>
@@ -88,11 +85,9 @@ search: false
 
 <section id="tracks" class="hk-section">
   <div class="hk-wrap">
-    <p class="hk-kicker">Tracks</p>
     <h2>Pick a track</h2>
     <div class="hk-cards">
       <article class="hk-card">
-        <p class="hk-card-tag">First-year track</p>
         <h3>Trillium</h3>
         <p>Design a game for Trillium, a small handheld-style console made by the team. Its CPU, graphics and sound are written in SystemVerilog, and you write your game in C. Work within its memory, graphics and storage limits, then get your game running on the console hardware.</p>
         <dl class="hk-spec">
@@ -108,7 +103,6 @@ search: false
       <article class="hk-card hk-card-img">
         <img src="assets/img/layout-seminar.jpg" alt="Students at a UofT ASIC seminar on chip layout">
         <div>
-          <p class="hk-card-tag">ASIC track</p>
           <h3>Design a chip</h3>
           <p>Design a chip for video games on the SKY130 process with open-source tools.</p>
           <ul class="hk-list">
@@ -125,21 +119,17 @@ search: false
 
 <section id="schedule" class="hk-section hk-section-alt">
   <div class="hk-wrap">
-    <p class="hk-kicker">Schedule</p>
     <h2>How the week runs</h2>
     <ol class="hk-steps">
       <li>
-        <span class="hk-step-n">01</span>
         <h3>Kickoff and workshops</h3>
         <p>Get your tools installed and sit in on crash courses for your track.</p>
       </li>
       <li>
-        <span class="hk-step-n">02</span>
         <h3>Design sprint</h3>
         <p>Build, test and iterate on your project, with mentors on hand through the week.</p>
       </li>
       <li>
-        <span class="hk-step-n">03</span>
         <h3>Demos and judging</h3>
         <p>Show your work to a panel of judges from the university and industry.</p>
       </li>
@@ -159,7 +149,6 @@ search: false
 <section id="prizes" class="hk-section">
   <div class="hk-wrap hk-two hk-two-media">
     <div>
-      <p class="hk-kicker">Prizes</p>
       <h2>Prizes include tapeouts</h2>
       <p>The best designs can be sent off to be made into real chips. The rest of the prize list and the judging criteria will be announced before the event.</p>
       <!-- TODO: prize categories and judging criteria -->
@@ -177,7 +166,6 @@ search: false
     <div class="hk-past-head">
       <img class="hk-past-logo" src="assets/brand/ic-hacks-2026.png" alt="The IC Hacks 2026 logo">
       <div>
-        <p class="hk-kicker">IC Hacks 2026</p>
         <h2>What teams built last year</h2>
       </div>
     </div>
@@ -198,7 +186,6 @@ search: false
 
 <section id="faq" class="hk-section">
   <div class="hk-wrap hk-narrow">
-    <p class="hk-kicker">FAQ</p>
     <h2>Questions</h2>
     <div class="hk-faq">
       <details>
@@ -243,7 +230,6 @@ search: false
 <section id="sponsors" class="hk-section hk-section-alt">
   <div class="hk-wrap hk-two hk-two-media">
     <div>
-      <p class="hk-kicker">Sponsors</p>
       <h2>Sponsors</h2>
       <!-- TODO: sponsor logos -->
       <p class="hk-note">Sponsors for 2027 will be listed here.</p>

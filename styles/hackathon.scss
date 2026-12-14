@@ -1,7 +1,7 @@
 /*-- scss:defaults --*/
 
 // UofT ASIC IC Hackathon theme: the docs.uoftasic.com dark theme, used as the
-// only theme, with Signal Yellow (#F1C500) as the hackathon accent.
+// only theme, in the UofT ASIC docs dark blues.
 $primary: #7CC4E8;
 $secondary: #38A3C7;
 $info: #38A3C7;
@@ -26,7 +26,7 @@ $line-height-base: 1.65;
 
 $navbar-bg: #0A1120;
 $navbar-fg: #EDF2FA;
-$navbar-hl: #F1C500;
+$navbar-hl: #7CC4E8;
 
 $sidebar-bg: #111A2E;
 $sidebar-fg: #B4C3DB;
@@ -53,7 +53,7 @@ $callout-color-caution: #E86A58;
   --asic-teal-ink: #7CC4E8;
   --asic-red: #E86A58;
   --asic-purple: #A763B5;
-  --asic-yellow: #F1C500;
+  --asic-yellow: #7CC4E8;
 
   --asic-bg: #0D1526;
   --asic-surface: #141F35;
@@ -63,7 +63,7 @@ $callout-color-caution: #E86A58;
   --asic-rule: #24344F;
   --asic-rule-subtle: #1B2842;
 
-  --asic-cta-bg: #F1C500;
+  --asic-cta-bg: #7CC4E8;
   --asic-cta-bg-hover: #FFD426;
   --asic-cta-fg: #14171F;
 
@@ -120,7 +120,7 @@ nav.sidebar.sidebar-navigation:not(.rollup) {
 }
 
 #quarto-sidebar .sidebar-item a.active {
-  color: #F1C500 !important;
+  color: #7CC4E8 !important;
   font-weight: 600;
 }
 
