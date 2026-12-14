@@ -259,7 +259,7 @@ body:has(.hk) #quarto-content {
 /* ---------- Images in sections ---------- */
 
 .hk-two-media {
-  align-items: center !important;
+  align-items: start;
 }
 
 .hk-card.hk-card-img {
@@ -693,4 +693,63 @@ body:has(.hk) #quarto-content {
   .hk-two .hk-figure {
     margin-left: 0;
   }
+}
+
+/* ---------- Review fixes (focus, tap size, alignment, scale) ---------- */
+
+.hk a:focus-visible,
+.nav-footer a:focus-visible {
+  outline: 2px solid var(--asic-blue);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (max-width: 767px) {
+  .nav-footer .nav-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+.hk-two.hk-two-media {
+  align-items: start;
+}
+
+.hk .hk-stat,
+.hk-stats strong {
+  font-size: clamp(1.6rem, 3vw, 2.1rem) !important;
+}
+
+/* Navbar and footer share the content edges on the landing page */
+body:has(.hk) #quarto-header .navbar > .container-fluid,
+body:has(.hk) .nav-footer {
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hk-past-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+
+@media (min-width: 900px) {
+  .hk-past-row {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 3rem;
+  }
+
+  .hk-past-row .hk-figure-small {
+    max-width: none;
+    margin: 0;
+  }
+}
+
+/* Images carry width/height for layout stability; keep their ratio */
+:where(.hk) img {
+  height: auto;
 }

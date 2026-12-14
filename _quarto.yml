@@ -12,6 +12,9 @@ website:
   repo-branch: main
   favicon: assets/brand/ic-hacks-mark.svg
   page-navigation: true
+  open-graph: true
+  twitter-card: true
+  image: assets/img/hero-students-chip.png
   search:
     location: navbar
     type: overlay

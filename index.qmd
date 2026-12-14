@@ -1,5 +1,7 @@
 ---
 pagetitle: "UofT IC Hacks 2027"
+description: "UofT IC Hacks 2027: a week-long chip design hackathon at the University of Toronto, February 15 to 19, 2027. Design a game for the Trillium console or a chip for video games on SKY130. Beginners welcome; prizes include tapeouts."
+image: assets/img/hero-students-chip.png
 page-layout: custom
 toc: false
 search: false
@@ -33,7 +35,6 @@ search: false
         <a class="hk-btn hk-btn-primary" href="#" aria-disabled="true">Sign-ups open soon</a>
         <!-- TODO: replace with the Luma event page once it exists -->
         <a class="hk-btn" href="https://lu.ma/uoft-asic">Luma calendar</a>
-        <a class="hk-btn" href="https://discord.gg/hrJnP5UsGz">Join the Discord</a>
       </div>
     </div>
 
@@ -100,7 +101,7 @@ search: false
         <a class="hk-card-link" href="trillium-docs/index.html">Trillium docs →</a>
       </article>
       <article class="hk-card hk-card-img">
-        <img src="assets/img/layout-seminar.jpg" alt="Students at a UofT ASIC seminar on chip layout">
+        <img width="1100" height="619" loading="lazy" decoding="async" src="assets/img/layout-seminar.jpg" alt="Students at a UofT ASIC seminar on chip layout">
         <div>
           <h3>Design a chip</h3>
           <p>Design a chip for video games on the SKY130 process with open-source tools.</p>
@@ -154,7 +155,7 @@ search: false
       <p class="hk-note">Full prize list and judging criteria <span class="tba">TBA</span></p>
     </div>
     <figure class="hk-figure">
-      <img src="assets/img/simproc-board.jpg" alt="The team's SimProc chip on its Tiny Tapeout demo board, still in the anti-static bag">
+      <img width="900" height="895" loading="lazy" decoding="async" src="assets/img/simproc-board.jpg" alt="The team's SimProc chip on its Tiny Tapeout demo board, still in the anti-static bag">
       <figcaption>SimProc, the team's first chip, back from the fab</figcaption>
     </figure>
   </div>
@@ -163,22 +164,24 @@ search: false
 <section id="past" class="hk-section hk-section-alt">
   <div class="hk-wrap">
     <div class="hk-past-head">
-      <img class="hk-past-logo" src="assets/brand/ic-hacks-2026.png" alt="The IC Hacks 2026 logo">
+      <img width="160" height="185" loading="lazy" decoding="async" class="hk-past-logo" src="assets/brand/ic-hacks-2026.png" alt="The IC Hacks 2026 logo">
       <div>
         <h2>What teams built last year</h2>
       </div>
     </div>
     <p>Implant chips, RTL accelerators, trading hardware, audio processors and a hardware ray tracer. Every project is in the <a href="https://uoft-ic-hackathon.devpost.com/project-gallery">2026 Devpost gallery</a>.</p>
     <a class="hk-gallery-wide" href="https://uoft-ic-hackathon.devpost.com/project-gallery">
-      <img src="assets/img/2026-projects.jpg" alt="Grid of IC Hacks 2026 project submissions on Devpost, several marked as winners">
+      <img width="1191" height="662" loading="lazy" decoding="async" src="assets/img/2026-projects.jpg" alt="Grid of IC Hacks 2026 project submissions on Devpost, several marked as winners">
     </a>
+    <div class="hk-past-row">
     <figure class="hk-figure hk-figure-small">
-      <img src="assets/img/2026-fpgaudio.jpg" alt="The FPGAudio team presenting at IC Hacks 2026">
+      <img width="800" height="600" loading="lazy" decoding="async" src="assets/img/2026-fpgaudio.jpg" alt="The FPGAudio team presenting at IC Hacks 2026">
       <figcaption>FPGAudio presenting at IC Hacks 2026</figcaption>
     </figure>
     <div class="hk-partner">
       <span class="hk-partner-k">2026 run with</span>
-      <span class="hk-partner-logo"><img src="assets/img/cognichip.png" alt="Cognichip"></span>
+      <span class="hk-partner-logo"><img width="400" height="67" loading="lazy" decoding="async" src="assets/img/cognichip.png" alt="Cognichip"></span>
+    </div>
     </div>
   </div>
 </section>
@@ -235,7 +238,7 @@ search: false
       <p>Companies can run a workshop, send mentors and judges, or fund a prize. The sponsorship tiers are on <a href="https://docs.uoftasic.com/partnerships/">docs.uoftasic.com</a>.</p>
     </div>
     <figure class="hk-figure">
-      <img src="assets/img/fall-kickoff.jpg" alt="A full room of students at the UofT ASIC fall kickoff, September 2026">
+      <img width="1400" height="1050" loading="lazy" decoding="async" src="assets/img/fall-kickoff.jpg" alt="A full room of students at the UofT ASIC fall kickoff, September 2026">
       <figcaption>The UofT ASIC fall kickoff, September 2026</figcaption>
     </figure>
   </div>
