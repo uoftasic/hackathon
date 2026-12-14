@@ -574,26 +574,18 @@ body:has(.hk) #quarto-content {
   color: var(--hk-signal);
 }
 
-/* ---------- Die photo in the hero ---------- */
+/* ---------- Illustration in the hero ---------- */
 
-.hk-hero-die {
+.hk-hero-art {
   margin: 0;
 }
 
-.hk-hero-die img {
+.hk-hero-art img {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
-  object-fit: cover;
-  border-radius: 3px;
-  border: 1px solid var(--asic-rule);
-  box-shadow: 0 24px 60px rgba(30, 55, 101, 0.18);
-}
-
-.hk-hero-die figcaption {
-  margin-top: 0.75rem;
-  font-size: 0.875rem;
-  color: var(--asic-ink-muted);
+  max-width: 560px;
+  height: auto;
+  margin: 0 auto;
 }
 
 /* Navbar mark at its own ratio */
@@ -676,4 +668,29 @@ body:has(.hk) #quarto-content {
 .hk-hero {
   margin-top: -1.5rem;
   padding-top: 7rem;
+}
+
+/* ---------- Narrow and tablet widths ---------- */
+
+@media (max-width: 520px) {
+  .hk-spec {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hk-spec dd {
+    font-size: 1rem;
+  }
+}
+
+/* Single-column media sections: keep photos and the hero art from
+   filling a whole tablet screen. */
+@media (max-width: 899px) {
+  .hk-two .hk-figure,
+  .hk-hero-art img {
+    max-width: 440px;
+  }
+
+  .hk-two .hk-figure {
+    margin-left: 0;
+  }
 }

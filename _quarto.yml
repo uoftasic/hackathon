@@ -10,15 +10,15 @@ website:
   site-url: https://hackathon.uoftasic.com
   repo-url: https://github.com/uoftasic/hackathon
   repo-branch: main
-  favicon: assets/brand/mark-navy.svg
+  favicon: assets/brand/ic-hacks-mark.svg
   page-navigation: true
   search:
     location: navbar
     type: overlay
 
   navbar:
-    logo: assets/brand/mark-navy.svg
-    logo-alt: "UofT ASIC"
+    logo: assets/brand/ic-hacks-mark.svg
+    logo-alt: "UofT IC Hacks"
     title: "UofT IC Hacks"
     pinned: true
     left:

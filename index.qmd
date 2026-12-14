@@ -37,9 +37,8 @@ search: false
       </div>
     </div>
 
-    <figure class="hk-hero-die">
-      <img src="assets/img/simproc-die.png" alt="Layout of SimProc, the UofT ASIC Team's first chip">
-      <figcaption>SimProc, the team's first chip</figcaption>
+    <figure class="hk-hero-art">
+      <img src="assets/img/hero-students-chip.svg" alt="Three students building a custom chip: one carries a new cell to an empty slot in the layout, one writes the design on a laptop, one inspects the pins with a magnifier">
     </figure>
   </div>
 </section>
