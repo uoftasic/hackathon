@@ -5,25 +5,27 @@ project:
     - CNAME
 
 website:
-  title: "IC Hackathon"
+  title: "IC Hacks 2027"
   description: "The UofT ASIC IC Hackathon: a week of hardware design during spring reading week at the University of Toronto."
   site-url: https://hackathon.uoftasic.com
   repo-url: https://github.com/uoftasic/hackathon
   repo-branch: main
-  favicon: assets/brand/favicon.svg
+  favicon: assets/brand/ic-hacks-mark.svg
   page-navigation: true
   search:
     location: navbar
     type: overlay
 
   navbar:
-    logo: assets/brand/mark.svg
-    logo-alt: "UofT ASIC"
-    title: "IC Hackathon"
+    logo: assets/brand/ic-hacks-mark.svg
+    logo-alt: "IC Hacks"
+    title: "IC Hacks 2027"
     pinned: true
     left:
       - text: "About"
         href: index.qmd#about
+      - text: "Challenge"
+        href: index.qmd#challenge
       - text: "Tracks"
         href: index.qmd#tracks
       - text: "Schedule"

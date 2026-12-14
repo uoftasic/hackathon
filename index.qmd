@@ -1,5 +1,5 @@
 ---
-pagetitle: "UofT ASIC IC Hackathon 2027"
+pagetitle: "IC Hacks 2027 · UofT ASIC IC Hackathon"
 page-layout: custom
 toc: false
 search: false
@@ -20,9 +20,9 @@ search: false
   <div class="hk-hero-bg" aria-hidden="true"></div>
   <div class="hk-wrap hk-hero-grid">
     <div class="hk-hero-copy">
-      <p class="hk-eyebrow">UofT ASIC Team · Reading Week 2027</p>
-      <h1 class="hk-title">IC Hackathon <span class="hk-year">2027</span></h1>
-      <p class="hk-lede">Seven days to design real hardware. Start with workshops, build with mentors beside you, and show your work to judges at the end of the week. Prizes include tapeouts. No chip design experience needed.</p>
+      <p class="hk-eyebrow">The UofT ASIC IC Hackathon · Reading Week 2027</p>
+      <h1 class="hk-title">IC Hacks <span class="hk-year">2027</span></h1>
+      <p class="hk-lede">Seven days to design real hardware. This year's challenge is chips for video games. Start with workshops, build with mentors beside you, and show your work to judges at the end of the week. Prizes include tapeouts. No chip design experience needed.</p>
 
       <dl class="hk-facts">
         <div><dt>When</dt><dd>February 15–19, 2027, over Reading Week</dd></div>
@@ -39,10 +39,9 @@ search: false
       </div>
     </div>
 
-    <figure class="hk-hero-photo">
-      <img src="assets/img/2026-fpgaudio.jpg" alt="The FPGAudio team presenting at the 2026 IC Hackathon">
-      <figcaption>FPGAudio presenting at the 2026 IC Hackathon</figcaption>
-    </figure>
+    <div class="hk-hero-logo" aria-hidden="true">
+      <img src="assets/brand/ic-hacks-mark.svg" alt="">
+    </div>
   </div>
 </section>
 
@@ -74,7 +73,20 @@ search: false
   </div>
 </section>
 
-<section id="tracks" class="hk-section hk-section-alt">
+<section id="challenge" class="hk-section hk-section-alt">
+  <div class="hk-wrap hk-two">
+    <div>
+      <p class="hk-kicker">The challenge</p>
+      <h2>Chips for video games</h2>
+      <p>Games have pushed hardware forward for decades: custom chips for graphics, audio, memory, storage and motion control, and now AI acceleration. This year, every team builds hardware for games.</p>
+    </div>
+    <div class="hk-chips">
+      <span>Graphics</span><span>Audio</span><span>Memory</span><span>Storage</span><span>Motion control</span><span>AI acceleration</span>
+    </div>
+  </div>
+</section>
+
+<section id="tracks" class="hk-section">
   <div class="hk-wrap">
     <p class="hk-kicker">Tracks</p>
     <h2>Pick a track</h2>
@@ -82,7 +94,7 @@ search: false
       <article class="hk-card">
         <p class="hk-card-tag">First-year track</p>
         <h3>Trillium</h3>
-        <p>Trillium is a small game console made by the team. Its CPU, graphics and sound are written in SystemVerilog, and you write games for it in C. You get one week to fit as much fun as you can into 32 KB of ROM, then play it in a simulator or on an FPGA board.</p>
+        <p>Design a game for Trillium, a small handheld-style console made by the team. Its CPU, graphics and sound are written in SystemVerilog, and you write your game in C. Work within its memory, graphics and storage limits, then get your game running on the console hardware.</p>
         <dl class="hk-spec">
           <div><dt>Screen</dt><dd>160 × 120</dd></div>
           <div><dt>ROM</dt><dd>32 KB</dd></div>
@@ -98,7 +110,12 @@ search: false
         <div>
           <p class="hk-card-tag">ASIC track</p>
           <h3>Design a chip</h3>
-          <p>Design, simulate and lay out your own integrated circuit with open-source EDA tools, with mentors from the team and from industry.</p>
+          <p>Design a chip for video games on the SKY130 process with open-source tools.</p>
+          <ul class="hk-list">
+            <li>Keep the design synthesizable</li>
+            <li>Verify it with thorough testbenches</li>
+            <li>Optimize power, performance and area in your layout</li>
+          </ul>
           <a class="hk-card-link" href="asic-docs/index.html">ASIC docs →</a>
         </div>
       </article>
@@ -106,7 +123,7 @@ search: false
   </div>
 </section>
 
-<section id="schedule" class="hk-section">
+<section id="schedule" class="hk-section hk-section-alt">
   <div class="hk-wrap">
     <p class="hk-kicker">Schedule</p>
     <h2>How the week runs</h2>
@@ -127,12 +144,19 @@ search: false
         <p>Show your work to a panel of judges from the university and industry.</p>
       </li>
     </ol>
+    <h3 class="hk-sub">Format</h3>
+    <ul class="hk-rules">
+      <li>Office hours every day <span class="tba">times TBA</span></li>
+      <li>Judging is in person: at least one person from each team must be there</li>
+      <li>All code must be public and open source on GitHub</li>
+      <li>Submissions go on Devpost <span class="tba">deadline TBA</span></li>
+    </ul>
     <!-- TODO: day-by-day schedule -->
     <p class="hk-note">The day-by-day schedule will be posted here closer to the event. Monday, February 15 is Family Day.</p>
   </div>
 </section>
 
-<section id="prizes" class="hk-section hk-section-alt">
+<section id="prizes" class="hk-section">
   <div class="hk-wrap hk-two hk-two-media">
     <div>
       <p class="hk-kicker">Prizes</p>
@@ -148,14 +172,23 @@ search: false
   </div>
 </section>
 
-<section id="past" class="hk-section">
+<section id="past" class="hk-section hk-section-alt">
   <div class="hk-wrap">
-    <p class="hk-kicker">2026</p>
-    <h2>What teams built last year</h2>
+    <div class="hk-past-head">
+      <img class="hk-past-logo" src="assets/brand/ic-hacks-2026.png" alt="The IC Hacks 2026 logo">
+      <div>
+        <p class="hk-kicker">IC Hacks 2026</p>
+        <h2>What teams built last year</h2>
+      </div>
+    </div>
     <p>Implant chips, RTL accelerators, trading hardware, audio processors and a hardware ray tracer. Every project is in the <a href="https://uoft-ic-hackathon.devpost.com/project-gallery">2026 Devpost gallery</a>.</p>
     <a class="hk-gallery-wide" href="https://uoft-ic-hackathon.devpost.com/project-gallery">
       <img src="assets/img/2026-projects.jpg" alt="Grid of 2026 IC Hackathon project submissions on Devpost, several marked as winners">
     </a>
+    <figure class="hk-figure hk-figure-small">
+      <img src="assets/img/2026-fpgaudio.jpg" alt="The FPGAudio team presenting at IC Hacks 2026">
+      <figcaption>FPGAudio presenting at IC Hacks 2026</figcaption>
+    </figure>
     <div class="hk-partner">
       <span class="hk-partner-k">2026 run with</span>
       <span class="hk-partner-logo"><img src="assets/img/cognichip.png" alt="Cognichip"></span>
@@ -163,7 +196,7 @@ search: false
   </div>
 </section>
 
-<section id="faq" class="hk-section hk-section-alt">
+<section id="faq" class="hk-section">
   <div class="hk-wrap hk-narrow">
     <p class="hk-kicker">FAQ</p>
     <h2>Questions</h2>
@@ -207,7 +240,7 @@ search: false
   </div>
 </section>
 
-<section id="sponsors" class="hk-section">
+<section id="sponsors" class="hk-section hk-section-alt">
   <div class="hk-wrap hk-two hk-two-media">
     <div>
       <p class="hk-kicker">Sponsors</p>
