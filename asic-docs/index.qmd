@@ -1,6 +1,6 @@
 ---
 title: "ASIC track"
-subtitle: "Documentation for teams designing a chip at the IC Hackathon."
+subtitle: "Documentation for teams designing a chip at UofT IC Hacks."
 ---
 
 These pages cover everything an ASIC-track team needs during the week: setting up the tools, the design flow from RTL or schematic to layout, and what to hand in at the end.

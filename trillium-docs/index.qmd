@@ -3,7 +3,7 @@ title: "Trillium"
 subtitle: "Documentation for the first-year track: write a game for the Trillium console."
 ---
 
-Trillium is a small game console made by the UofT ASIC Team for the IC Hackathon. The console is hardware written in SystemVerilog: a RISC-V CPU, a video unit that draws tiles and sprites, and a sound chip. You write a game for it in C, and run it either in a simulator on your laptop or on a DE1-SoC FPGA board with a VGA monitor.
+Trillium is a small game console made by the UofT ASIC Team for UofT IC Hacks. The console is hardware written in SystemVerilog: a RISC-V CPU, a video unit that draws tiles and sprites, and a sound chip. You write a game for it in C, and run it either in a simulator on your laptop or on a DE1-SoC FPGA board with a VGA monitor.
 
 The goal for the week is to fit as much fun as you can into very little:
 

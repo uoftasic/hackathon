@@ -5,8 +5,8 @@ project:
     - CNAME
 
 website:
-  title: "IC Hacks 2027"
-  description: "The UofT ASIC IC Hackathon: a week of hardware design during spring reading week at the University of Toronto."
+  title: "UofT IC Hacks"
+  description: "UofT IC Hacks: a week of hardware design during spring reading week at the University of Toronto."
   site-url: https://hackathon.uoftasic.com
   repo-url: https://github.com/uoftasic/hackathon
   repo-branch: main
@@ -19,7 +19,7 @@ website:
   navbar:
     logo: assets/brand/ic-hacks-mark.svg
     logo-alt: "IC Hacks"
-    title: "IC Hacks 2027"
+    title: "UofT IC Hacks"
     pinned: true
     left:
       - text: "About"

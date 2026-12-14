@@ -1,6 +1,6 @@
 # hackathon.uoftasic.com
 
-The website for the UofT ASIC IC Hackathon, built with [Quarto](https://quarto.org/).
+The website for UofT IC Hacks, built with [Quarto](https://quarto.org/).
 
 - `index.qmd`: the landing page (custom HTML, styled by `styles/landing.css`).
 - `asic-docs/`: documentation for the ASIC track, served at `/asic-docs/`.

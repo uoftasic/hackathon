@@ -1,5 +1,5 @@
 ---
-pagetitle: "IC Hacks 2027 · UofT ASIC IC Hackathon"
+pagetitle: "UofT IC Hacks 2027"
 page-layout: custom
 toc: false
 search: false
@@ -20,7 +20,7 @@ search: false
   <div class="hk-hero-bg" aria-hidden="true"></div>
   <div class="hk-wrap hk-hero-grid">
     <div class="hk-hero-copy">
-      <h1 class="hk-title">IC Hacks <span class="hk-year">2027</span></h1>
+      <h1 class="hk-title">UofT IC Hacks <span class="hk-year">2027</span></h1>
       <p class="hk-lede">Seven days to design real hardware. This year's challenge is chips for video games. Start with workshops, build with mentors beside you, and show your work to judges at the end of the week. Prizes include tapeouts. No chip design experience needed.</p>
 
       <dl class="hk-facts">
@@ -44,7 +44,7 @@ search: false
   </div>
 </section>
 
-<section class="hk-stats" aria-label="The 2026 IC Hackathon in numbers">
+<section class="hk-stats" aria-label="IC Hacks 2026 in numbers">
   <div class="hk-wrap hk-stats-row">
     <div><p class="hk-stat">200+</p><p class="hk-stat-k">applicants in 2026</p></div>
     <div><p class="hk-stat">26</p><p class="hk-stat-k">teams competed</p></div>
@@ -57,7 +57,7 @@ search: false
   <div class="hk-wrap hk-two">
     <div>
       <h2>A week to go from zero to hardware</h2>
-      <p>The IC Hackathon is the UofT ASIC Team's yearly design sprint, held over Reading Week. It's built for students who haven't designed hardware before as much as for those who have. Every team gets set up with open-source tools on day one, works with mentors through the week, and presents to judges at the end.</p>
+      <p>UofT IC Hacks is the UofT ASIC Team's yearly design sprint, held over Reading Week. It's built for students who haven't designed hardware before as much as for those who have. Every team gets set up with open-source tools on day one, works with mentors through the week, and presents to judges at the end.</p>
       <p>In 2026 we ran what we believe was Canada's first IC hackathon. Over 200 students applied and 26 teams went from workshops to real designs in seven days.</p>
     </div>
     <ul class="hk-glance">
@@ -171,7 +171,7 @@ search: false
     </div>
     <p>Implant chips, RTL accelerators, trading hardware, audio processors and a hardware ray tracer. Every project is in the <a href="https://uoft-ic-hackathon.devpost.com/project-gallery">2026 Devpost gallery</a>.</p>
     <a class="hk-gallery-wide" href="https://uoft-ic-hackathon.devpost.com/project-gallery">
-      <img src="assets/img/2026-projects.jpg" alt="Grid of 2026 IC Hackathon project submissions on Devpost, several marked as winners">
+      <img src="assets/img/2026-projects.jpg" alt="Grid of IC Hacks 2026 project submissions on Devpost, several marked as winners">
     </a>
     <figure class="hk-figure hk-figure-small">
       <img src="assets/img/2026-fpgaudio.jpg" alt="The FPGAudio team presenting at IC Hacks 2026">
