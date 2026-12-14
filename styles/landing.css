@@ -1,62 +1,56 @@
-/* ---------- Palette: the UofT ASIC docs dark theme, blues only ---------- */
+/* ---------- Palette ----------
+   Everything follows the docs.uoftasic.com theme (light.scss / dark.scss):
+   the --hk-* names below only alias its --asic-* variables. The hero is
+   always the dark version, like a navy band, in both modes. */
 
-:root {
-  --hk-ground: #0D1526;
-  --hk-ground-alt: #0A1120;
-  --hk-surface: #111A2E;
-  --hk-rule: #24344F;
-  --hk-ink: #EDF2FA;
-  --hk-ink-muted: #B4C3DB;
-  --hk-accent: #7CC4E8;
-  --hk-accent-hover: #BAE6FD;
-  --hk-on-accent: #0A1120;
-  --hk-accent-soft: rgba(124, 196, 232, 0.10);
-  --hk-accent-line: rgba(124, 196, 232, 0.45);
-  --hk-accent-faint: rgba(124, 196, 232, 0.05);
-  --hk-accent-glow: rgba(56, 163, 199, 0.30);
-  --hk-glow: rgba(56, 163, 199, 0.18);
+.hk {
+  --hk-ground: var(--asic-bg);
+  --hk-ground-alt: var(--asic-surface);
+  --hk-surface: var(--asic-bg);
+  --hk-rule: var(--asic-rule);
+  --hk-accent: var(--asic-blue);
+  --hk-accent-hover: var(--asic-blue-hover);
+  --hk-on-accent: var(--asic-cta-fg);
+  --hk-accent-soft: color-mix(in srgb, var(--asic-blue) 9%, transparent);
+  --hk-accent-line: color-mix(in srgb, var(--asic-blue) 45%, transparent);
+  --hk-accent-faint: color-mix(in srgb, var(--asic-blue) 5%, transparent);
+}
+
+.hk-hero {
+  --asic-bg: #0D1526;
+  --asic-surface: #141F35;
+  --asic-ink: #EDF2FA;
+  --asic-ink-muted: #A8B8D2;
+  --asic-rule: #24344F;
+  --asic-blue: #7CC4E8;
+  --asic-blue-hover: #BAE6FD;
+  --asic-cta-bg: #F1C500;
+  --asic-cta-bg-hover: #FFD426;
+  --asic-cta-fg: #14171F;
+  --hk-glow: rgba(56, 163, 199, 0.16);
+  --hk-grid: transparent;
+  --hk-accent-glow: rgba(56, 163, 199, 0.28);
   --hk-scrim-a: rgba(13, 21, 38, 0.97);
   --hk-scrim-b: rgba(13, 21, 38, 0.88);
   --hk-scrim-c: rgba(13, 21, 38, 0.55);
-  --hk-die-filter: grayscale(0.6) hue-rotate(-10deg);
+  --hk-die-filter: none;
+  --hk-surface: rgba(20, 31, 53, 0.6);
+  --hk-signal: #7CC4E8;
+  --hk-signal-soft: rgba(124, 196, 232, 0.10);
+  --hk-accent-line: rgba(124, 196, 232, 0.45);
+  color: var(--asic-ink);
 }
 
-/* Drive the shared theme variables from the palette so docs pages match */
-:root {
-  --asic-bg: var(--hk-ground);
-  --asic-surface: var(--hk-surface);
-  --asic-rule: var(--hk-rule);
-  --asic-ink: var(--hk-ink);
-  --asic-ink-muted: var(--hk-ink-muted);
-  --asic-blue: var(--hk-accent);
-}
-
-body {
-  background-color: var(--hk-ground) !important;
-}
-
-.navbar,
-#quarto-header > nav.navbar,
-.quarto-secondary-nav {
-  background-color: var(--hk-ground) !important;
-  border-bottom-color: var(--hk-rule) !important;
-}
-
-#quarto-sidebar.sidebar-navigation,
-nav.sidebar.sidebar-navigation:not(.rollup),
-.nav-footer {
-  background-color: var(--hk-ground-alt) !important;
-  border-color: var(--hk-rule) !important;
-}
-
-#quarto-sidebar .sidebar-item a.active,
-#quarto-margin-sidebar nav[role="doc-toc"] a.active {
-  color: var(--hk-accent) !important;
-  border-left-color: var(--hk-accent) !important;
-}
-
-main.content a {
-  color: var(--hk-accent);
+body.quarto-light .hk-hero {
+  --asic-bg: #1E3765;
+  --asic-surface: #15284A;
+  --asic-rule: #15284A;
+  --asic-ink-muted: #DCE5F2;
+  --hk-scrim-a: rgba(30, 55, 101, 0.97);
+  --hk-scrim-b: rgba(30, 55, 101, 0.9);
+  --hk-scrim-c: rgba(30, 55, 101, 0.6);
+  --hk-surface: rgba(21, 40, 74, 0.7);
+  --hk-signal: #BAE6FD;
 }
 
 /* ==========================================================================
@@ -139,7 +133,7 @@ body:has(.hk) #quarto-content {
   line-height: 1.02;
   letter-spacing: -0.02em;
   margin: 0 0 1.25rem;
-  color: #FFFFFF;
+  color: var(--asic-ink);
   border: none;
 }
 
@@ -199,20 +193,20 @@ body:has(.hk) #quarto-content {
 
 .hk .hk-btn:hover {
   border-color: var(--asic-blue);
-  color: #FFFFFF;
+  color: var(--asic-ink);
   transform: translateY(-1px);
 }
 
 .hk .hk-btn-primary {
-  background: var(--hk-signal);
-  border-color: var(--hk-signal);
-  color: var(--hk-on-accent);
+  background: var(--asic-cta-bg);
+  border-color: var(--asic-cta-bg);
+  color: var(--asic-cta-fg);
 }
 
 .hk .hk-btn-primary:hover {
-  background: var(--hk-accent-hover);
-  border-color: var(--hk-accent-hover);
-  color: var(--hk-on-accent);
+  background: var(--asic-cta-bg-hover);
+  border-color: var(--asic-cta-bg-hover);
+  color: var(--asic-cta-fg);
 }
 
 .hk .hk-btn[aria-disabled="true"] {
@@ -402,14 +396,14 @@ body:has(.hk) #quarto-content {
   margin: 0 0 1.5rem;
   border: none;
   padding: 0;
-  color: #FFFFFF;
+  color: var(--asic-ink);
 }
 
 .hk h3 {
   font-size: 1.15rem;
   font-weight: 600;
   margin: 0 0 0.5rem;
-  color: #FFFFFF;
+  color: var(--asic-ink);
 }
 
 .hk p {
@@ -563,7 +557,7 @@ body:has(.hk) #quarto-content {
   padding: 1.1rem 2rem 1.1rem 0;
   font-weight: 600;
   position: relative;
-  color: #FFFFFF;
+  color: var(--asic-ink);
 }
 
 .hk-faq summary::-webkit-details-marker {
@@ -719,4 +713,12 @@ body:has(.hk) #quarto-content {
 .hk-figure-small {
   max-width: 520px;
   margin: 0 0 2rem;
+}
+
+/* Quarto pads the body by the header height measured at load, which can
+   run a few pixels taller than the navbar once fonts settle. Tuck the hero
+   up under the fixed header so no strip shows between them. */
+.hk-hero {
+  margin-top: -1.5rem;
+  padding-top: 7rem;
 }
