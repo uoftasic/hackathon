@@ -17,7 +17,6 @@ search: false
 <div class="hk">
 
 <section class="hk-hero">
-  <div class="hk-hero-bg" aria-hidden="true"></div>
   <div class="hk-wrap hk-hero-grid">
     <div class="hk-hero-copy">
       <h1 class="hk-title">UofT IC Hacks <span class="hk-year">2027</span></h1>
@@ -38,9 +37,10 @@ search: false
       </div>
     </div>
 
-    <div class="hk-hero-logo" aria-hidden="true">
-      <img src="assets/brand/ic-hacks-mark.svg" alt="">
-    </div>
+    <figure class="hk-hero-die">
+      <img src="assets/img/simproc-die.png" alt="Layout of SimProc, the UofT ASIC Team's first chip">
+      <figcaption>SimProc, the team's first chip</figcaption>
+    </figure>
   </div>
 </section>
 
